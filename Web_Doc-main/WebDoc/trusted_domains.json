@@ -1,0 +1,452 @@
+[
+  {
+    "분류": "은행",
+    "기관명": "KB국민은행",
+    "대표도메인": "kbstar.com",
+    "접속주소": "https://www.kbstar.com"
+  },
+  {
+    "분류": "은행",
+    "기관명": "신한은행",
+    "대표도메인": "shinhan.com",
+    "접속주소": "https://www.shinhan.com"
+  },
+  {
+    "분류": "은행",
+    "기관명": "우리은행",
+    "대표도메인": "wooribank.com",
+    "접속주소": "https://www.wooribank.com"
+  },
+  {
+    "분류": "은행",
+    "기관명": "하나은행",
+    "대표도메인": "kebhana.com",
+    "접속주소": "https://www.kebhana.com"
+  },
+  {
+    "분류": "은행",
+    "기관명": "NH농협은행",
+    "대표도메인": "nhbank.com",
+    "접속주소": "https://www.nhbank.com"
+  },
+  {
+    "분류": "은행",
+    "기관명": "IBK기업은행",
+    "대표도메인": "ibk.co.kr",
+    "접속주소": "https://www.ibk.co.kr"
+  },
+  {
+    "분류": "은행",
+    "기관명": "KDB산업은행",
+    "대표도메인": "kdb.co.kr",
+    "접속주소": "https://www.kdb.co.kr"
+  },
+  {
+    "분류": "은행",
+    "기관명": "한국수출입은행",
+    "대표도메인": "koreaexim.go.kr",
+    "접속주소": "https://www.koreaexim.go.kr"
+  },
+  {
+    "분류": "은행",
+    "기관명": "SC제일은행",
+    "대표도메인": "standardchartered.co.kr",
+    "접속주소": "https://www.standardchartered.co.kr"
+  },
+  {
+    "분류": "은행",
+    "기관명": "한국씨티은행",
+    "대표도메인": "citibank.co.kr",
+    "접속주소": "https://www.citibank.co.kr"
+  },
+  {
+    "분류": "은행",
+    "기관명": "Sh수협은행",
+    "대표도메인": "suhyup-bank.com",
+    "접속주소": "https://www.suhyup-bank.com"
+  },
+  {
+    "분류": "은행",
+    "기관명": "iM뱅크",
+    "대표도메인": "imbank.co.kr",
+    "접속주소": "https://www.imbank.co.kr"
+  },
+  {
+    "분류": "은행",
+    "기관명": "부산은행",
+    "대표도메인": "busanbank.co.kr",
+    "접속주소": "https://www.busanbank.co.kr"
+  },
+  {
+    "분류": "은행",
+    "기관명": "경남은행",
+    "대표도메인": "knbank.co.kr",
+    "접속주소": "https://www.knbank.co.kr"
+  },
+  {
+    "분류": "은행",
+    "기관명": "광주은행",
+    "대표도메인": "kjbank.com",
+    "접속주소": "https://www.kjbank.com"
+  },
+  {
+    "분류": "은행",
+    "기관명": "전북은행",
+    "대표도메인": "jbbank.co.kr",
+    "접속주소": "https://www.jbbank.co.kr"
+  },
+  {
+    "분류": "은행",
+    "기관명": "제주은행",
+    "대표도메인": "e-jejubank.com",
+    "접속주소": "https://www.e-jejubank.com"
+  },
+  {
+    "분류": "은행",
+    "기관명": "케이뱅크",
+    "대표도메인": "kbanknow.com",
+    "접속주소": "https://www.kbanknow.com"
+  },
+  {
+    "분류": "은행",
+    "기관명": "카카오뱅크",
+    "대표도메인": "kakaobank.com",
+    "접속주소": "https://www.kakaobank.com"
+  },
+  {
+    "분류": "은행",
+    "기관명": "토스뱅크",
+    "대표도메인": "tossbank.com",
+    "접속주소": "https://www.tossbank.com"
+  },
+  {
+    "분류": "카드사",
+    "기관명": "신한카드",
+    "대표도메인": "shinhancard.com",
+    "접속주소": "https://www.shinhancard.com"
+  },
+  {
+    "분류": "카드사",
+    "기관명": "BC카드",
+    "대표도메인": "bccard.com",
+    "접속주소": "https://www.bccard.com"
+  },
+  {
+    "분류": "카드사",
+    "기관명": "우리카드",
+    "대표도메인": "wooricard.com",
+    "접속주소": "https://www.wooricard.com"
+  },
+  {
+    "분류": "카드사",
+    "기관명": "KB국민카드",
+    "대표도메인": "kbcard.com",
+    "접속주소": "https://www.kbcard.com"
+  },
+  {
+    "분류": "카드사",
+    "기관명": "하나카드",
+    "대표도메인": "hanacard.co.kr",
+    "접속주소": "https://www.hanacard.co.kr"
+  },
+  {
+    "분류": "카드사",
+    "기관명": "현대카드",
+    "대표도메인": "hyundaicard.com",
+    "접속주소": "https://www.hyundaicard.com"
+  },
+  {
+    "분류": "카드사",
+    "기관명": "삼성카드",
+    "대표도메인": "samsungcard.co.kr",
+    "접속주소": "https://www.samsungcard.co.kr"
+  },
+  {
+    "분류": "카드사",
+    "기관명": "롯데카드",
+    "대표도메인": "lottecard.co.kr",
+    "접속주소": "https://www.lottecard.co.kr"
+  },
+  {
+    "분류": "증권사",
+    "기관명": "KB증권",
+    "대표도메인": "kbsec.com",
+    "접속주소": "https://www.kbsec.com"
+  },
+  {
+    "분류": "증권사",
+    "기관명": "한국투자증권",
+    "대표도메인": "truefriend.com",
+    "접속주소": "https://www.truefriend.com"
+  },
+  {
+    "분류": "증권사",
+    "기관명": "키움증권",
+    "대표도메인": "kiwoom.com",
+    "접속주소": "https://www.kiwoom.com"
+  },
+  {
+    "분류": "증권사",
+    "기관명": "삼성증권",
+    "대표도메인": "samsungpop.com",
+    "접속주소": "https://www.samsungpop.com"
+  },
+  {
+    "분류": "증권사",
+    "기관명": "대신증권",
+    "대표도메인": "daishin.com",
+    "접속주소": "https://www.daishin.com"
+  },
+  {
+    "분류": "증권사",
+    "기관명": "SK증권",
+    "대표도메인": "sks.co.kr",
+    "접속주소": "https://www.sks.co.kr"
+  },
+  {
+    "분류": "금융당국·유관기관",
+    "기관명": "금융위원회",
+    "대표도메인": "fsc.go.kr",
+    "접속주소": "https://www.fsc.go.kr"
+  },
+  {
+    "분류": "금융당국·유관기관",
+    "기관명": "금융감독원",
+    "대표도메인": "fss.or.kr",
+    "접속주소": "https://www.fss.or.kr"
+  },
+  {
+    "분류": "금융당국·유관기관",
+    "기관명": "한국은행",
+    "대표도메인": "bok.or.kr",
+    "접속주소": "https://www.bok.or.kr"
+  },
+  {
+    "분류": "금융당국·유관기관",
+    "기관명": "한국거래소",
+    "대표도메인": "krx.co.kr",
+    "접속주소": "https://www.krx.co.kr"
+  },
+  {
+    "분류": "금융당국·유관기관",
+    "기관명": "예금보험공사",
+    "대표도메인": "kdic.or.kr",
+    "접속주소": "https://www.kdic.or.kr"
+  },
+  {
+    "분류": "금융당국·유관기관",
+    "기관명": "금융결제원",
+    "대표도메인": "kftc.or.kr",
+    "접속주소": "https://www.kftc.or.kr"
+  },
+  {
+    "분류": "금융당국·유관기관",
+    "기관명": "금융투자협회",
+    "대표도메인": "kofia.or.kr",
+    "접속주소": "https://www.kofia.or.kr"
+  },
+  {
+    "분류": "생명보험",
+    "기관명": "한화생명",
+    "대표도메인": "hanwhalife.com",
+    "접속주소": "https://www.hanwhalife.com"
+  },
+  {
+    "분류": "생명보험",
+    "기관명": "삼성생명",
+    "대표도메인": "samsunglife.com",
+    "접속주소": "https://www.samsunglife.com"
+  },
+  {
+    "분류": "생명보험",
+    "기관명": "교보생명",
+    "대표도메인": "kyobo.co.kr",
+    "접속주소": "https://www.kyobo.co.kr"
+  },
+  {
+    "분류": "생명보험",
+    "기관명": "신한라이프",
+    "대표도메인": "shinhanlife.co.kr",
+    "접속주소": "https://www.shinhanlife.co.kr"
+  },
+  {
+    "분류": "생명보험",
+    "기관명": "DB생명",
+    "대표도메인": "idblife.com",
+    "접속주소": "https://www.idblife.com"
+  },
+  {
+    "분류": "생명보험",
+    "기관명": "NH농협생명",
+    "대표도메인": "nhlife.co.kr",
+    "접속주소": "https://www.nhlife.co.kr"
+  },
+  {
+    "분류": "손해보험",
+    "기관명": "삼성화재",
+    "대표도메인": "samsungfire.com",
+    "접속주소": "https://www.samsungfire.com"
+  },
+  {
+    "분류": "손해보험",
+    "기관명": "현대해상",
+    "대표도메인": "hi.co.kr",
+    "접속주소": "https://www.hi.co.kr"
+  },
+  {
+    "분류": "손해보험",
+    "기관명": "KB손해보험",
+    "대표도메인": "kbinsure.co.kr",
+    "접속주소": "https://www.kbinsure.co.kr"
+  },
+  {
+    "분류": "손해보험",
+    "기관명": "DB손해보험",
+    "대표도메인": "idbins.com",
+    "접속주소": "https://www.idbins.com"
+  },
+  {
+    "분류": "정부 포털",
+    "기관명": "정부24",
+    "대표도메인": "gov.kr",
+    "접속주소": "https://www.gov.kr"
+  },
+  {
+    "분류": "정부 포털",
+    "기관명": "정부24 추가 주소",
+    "대표도메인": "plus.gov.kr",
+    "접속주소": "https://plus.gov.kr"
+  },
+  {
+    "분류": "수사·치안",
+    "기관명": "경찰청",
+    "대표도메인": "police.go.kr",
+    "접속주소": "https://www.police.go.kr"
+  },
+  {
+    "분류": "피싱 대응",
+    "기관명": "피싱안심SOS",
+    "대표도메인": "counterscam112.go.kr",
+    "접속주소": "https://www.counterscam112.go.kr"
+  },
+  {
+    "분류": "세금",
+    "기관명": "국세청",
+    "대표도메인": "nts.go.kr",
+    "접속주소": "https://www.nts.go.kr"
+  },
+  {
+    "분류": "통관",
+    "기관명": "관세청",
+    "대표도메인": "customs.go.kr",
+    "접속주소": "https://www.customs.go.kr"
+  },
+  {
+    "분류": "건강보험",
+    "기관명": "국민건강보험공단",
+    "대표도메인": "nhis.or.kr",
+    "접속주소": "https://www.nhis.or.kr"
+  },
+  {
+    "분류": "건강보험",
+    "기관명": "건강보험심사평가원",
+    "대표도메인": "hira.or.kr",
+    "접속주소": "https://www.hira.or.kr"
+  },
+  {
+    "분류": "재난·안전",
+    "기관명": "소방청",
+    "대표도메인": "nfa.go.kr",
+    "접속주소": "https://www.nfa.go.kr"
+  },
+  {
+    "분류": "해양치안",
+    "기관명": "해양경찰청",
+    "대표도메인": "kcg.go.kr",
+    "접속주소": "https://www.kcg.go.kr"
+  },
+  {
+    "분류": "SNS",
+    "기관명": "카카오톡",
+    "대표도메인": "kakao.com",
+    "접속주소": "https://kakao.com"
+  },
+  {
+    "분류": "SNS",
+    "기관명": "인스타그램",
+    "대표도메인": "instagram.com",
+    "접속주소": "https://instagram.com"
+  },
+  {
+    "분류": "SNS",
+    "기관명": "페이스북",
+    "대표도메인": "facebook.com",
+    "접속주소": "https://facebook.com"
+  },
+  {
+    "분류": "SNS",
+    "기관명": "Threads",
+    "대표도메인": "threads.com",
+    "접속주소": "https://threads.com"
+  },
+  {
+    "분류": "SNS",
+    "기관명": "X",
+    "대표도메인": "x.com",
+    "접속주소": "https://x.com"
+  },
+  {
+    "분류": "SNS",
+    "기관명": "TikTok",
+    "대표도메인": "tiktok.com",
+    "접속주소": "https://tiktok.com"
+  },
+  {
+    "분류": "SNS",
+    "기관명": "YouTube",
+    "대표도메인": "youtube.com",
+    "접속주소": "https://youtube.com"
+  },
+  {
+    "분류": "SNS",
+    "기관명": "LinkedIn",
+    "대표도메인": "linkedin.com",
+    "접속주소": "https://linkedin.com"
+  },
+  {
+    "분류": "SNS",
+    "기관명": "Telegram",
+    "대표도메인": "telegram.org",
+    "접속주소": "https://telegram.org"
+  },
+  {
+    "분류": "SNS",
+    "기관명": "Pinterest",
+    "대표도메인": "pinterest.com",
+    "접속주소": "https://pinterest.com"
+  },
+  {
+    "분류": "SNS",
+    "기관명": "Discord",
+    "대표도메인": "discord.com",
+    "접속주소": "https://discord.com"
+  },
+  {
+    "분류": "SNS",
+    "기관명": "네이버 블로그",
+    "대표도메인": "blog.naver.com",
+    "접속주소": "https://blog.naver.com"
+  },
+  {
+    "분류": "SNS",
+    "기관명": "네이버 카페",
+    "대표도메인": "cafe.naver.com",
+    "접속주소": "https://cafe.naver.com"
+  },
+  {
+    "분류": "SNS",
+    "기관명": "네이버 밴드",
+    "대표도메인": "band.us",
+    "접속주소": "https://band.us"
+  }
+]
